@@ -1,0 +1,56 @@
+<resources>
+
+    <!-- Estilo del título en la Toolbar personalizada -->
+    <style name="ToolbarTitleStyle" parent="TextAppearance.AppCompat.Title">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Título dentro de los diálogos personalizados (Nuevo Cliente / Nuevo Servicio) -->
+    <style name="DialogTitle">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingBottom">12dp</item>
+    </style>
+
+    <!-- Etiquetas (labels) dentro de los diálogos -->
+    <style name="DialogLabel">
+        <item name="android:textColor">@color/cs_text_secondary</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingTop">8dp</item>
+    </style>
+
+    <!-- Campos de texto editables dentro de los diálogos -->
+    <style name="DialogEditText">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textColorHint">@color/cs_text_hint</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">8dp</item>
+    </style>
+
+    <!-- Título de las tarjetas (cards) en las listas -->
+    <style name="CardTitleText">
+        <item name="android:textColor">@color/cs_text_primary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Texto secundario en las tarjetas -->
+    <style name="CardSubText">
+        <item name="android:textColor">@color/cs_text_secondary</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <!-- Texto de los accesos rápidos del Dashboard -->
+    <style name="QuickAccessText">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+</resources>

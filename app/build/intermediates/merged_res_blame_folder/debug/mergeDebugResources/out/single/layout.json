@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "com.example.controlservicios.app-mergeDebugResources-33:/layout/fragment_placeholder.xml",
+        "source": "com.example.controlservicios.app-main-36:/layout/fragment_placeholder.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-mergeDebugResources-33:/layout/fragment_clientes.xml",
+        "source": "com.example.controlservicios.app-main-36:/layout/fragment_clientes.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-mergeDebugResources-33:/layout/dialog_cliente_detalle.xml",
+        "source": "com.example.controlservicios.app-main-36:/layout/dialog_cliente_detalle.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-mergeDebugResources-33:/layout/item_servicio.xml",
+        "source": "com.example.controlservicios.app-main-36:/layout/item_servicio.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-mergeDebugResources-33:/layout/item_cliente.xml",
+        "source": "com.example.controlservicios.app-main-36:/layout/item_cliente.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-mergeDebugResources-33:/layout/fragment_servicios.xml",
+        "source": "com.example.controlservicios.app-main-36:/layout/fragment_servicios.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-mergeDebugResources-33:/layout/dialog_servicio.xml",
+        "source": "com.example.controlservicios.app-main-36:/layout/dialog_servicio.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-mergeDebugResources-33:/layout/activity_main.xml",
+        "source": "com.example.controlservicios.app-main-36:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-mergeDebugResources-33:/layout/dialog_cliente.xml",
+        "source": "com.example.controlservicios.app-main-36:/layout/dialog_cliente.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-mergeDebugResources-33:/layout/fragment_home.xml",
+        "source": "com.example.controlservicios.app-main-36:/layout/fragment_home.xml"
+    }
+]

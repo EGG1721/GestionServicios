@@ -1,0 +1,8 @@
+com.example.controlservicios.app-pngs-0 C:\Users\jerne\Downloads\GestionServicios\app\build\generated\res\pngs\debug
+com.example.controlservicios.app-updated_navigation_xml-1 C:\Users\jerne\Downloads\GestionServicios\app\build\generated\updated_navigation_xml\debug
+com.example.controlservicios.app-packageDebugResources-2 C:\Users\jerne\Downloads\GestionServicios\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.controlservicios.app-packageDebugResources-3 C:\Users\jerne\Downloads\GestionServicios\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.controlservicios.app-debug-4 C:\Users\jerne\Downloads\GestionServicios\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.controlservicios.app-debug-5 C:\Users\jerne\Downloads\GestionServicios\app\src\debug\res
+com.example.controlservicios.app-main-6 C:\Users\jerne\Downloads\GestionServicios\app\src\main\res
+gradleHome-0 C:\Users\jerne\.gradle

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:background="@drawable/bg_card"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <TextView
+        android:id="@+id/tvItemClienteNombre"
+        style="@style/CardTitleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="Edenilson López"
+        xmlns:tools="http://schemas.android.com/tools" />
+
+    <TextView
+        android:id="@+id/tvItemClienteTelefono"
+        style="@style/CardSubText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        tools:text="7777 8888"
+        xmlns:tools="http://schemas.android.com/tools" />
+
+    <TextView
+        android:id="@+id/tvItemClienteCorreo"
+        style="@style/CardSubText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="edenilson.lopez@gmail.com"
+        xmlns:tools="http://schemas.android.com/tools" />
+
+    <TextView
+        android:id="@+id/tvItemClienteMunicipio"
+        style="@style/CardSubText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="Santa Ana Centro"
+        xmlns:tools="http://schemas.android.com/tools" />
+
+</LinearLayout>

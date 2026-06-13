@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema base de la aplicación: estilo personalizado oscuro -->
+    <style name="Theme.GestionServicios" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Colores de marca -->
+        <item name="colorPrimary">@color/cs_primary</item>
+        <item name="colorPrimaryDark">@color/cs_primary_dark</item>
+        <item name="colorAccent">@color/cs_fab</item>
+
+        <!-- Fondo general de la app -->
+        <item name="android:windowBackground">@color/cs_background</item>
+        <item name="android:colorBackground">@color/cs_background</item>
+
+        <!-- Color de la barra de estado -->
+        <item name="android:statusBarColor">@color/cs_primary_dark</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="23">false</item>
+    </style>
+</resources>

@@ -1,0 +1,194 @@
+[
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/layout_fragment_placeholder.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/layout/fragment_placeholder.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.controlservicios.app-main-36:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_ic_home.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/layout_fragment_servicios.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/layout/fragment_servicios.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_ic_person.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_ic_add.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_ic_search.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.controlservicios.app-main-36:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.controlservicios.app-main-36:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/layout_fragment_clientes.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/layout/fragment_clientes.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.controlservicios.app-main-36:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_ic_dollar.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/ic_dollar.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/layout_dialog_cliente_detalle.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/layout/dialog_cliente_detalle.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/layout_item_cliente.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/layout/item_cliente.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_ic_build.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/ic_build.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_ic_calendar.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_bg_btn_call.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/bg_btn_call.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_bg_quick_blue.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/bg_quick_blue.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_ic_edit.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.controlservicios.app-main-36:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_ic_call.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/ic_call.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_bg_card.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/color_bottom_nav_color.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/color/bottom_nav_color.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/layout_dialog_cliente.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/layout/dialog_cliente.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.controlservicios.app-main-36:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_ic_whatsapp.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/ic_whatsapp.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_bg_quick_orange.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/bg_quick_orange.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.controlservicios.app-main-36:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_bg_btn_whatsapp.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/bg_btn_whatsapp.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_bg_dialog.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/bg_dialog.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.controlservicios.app-main-36:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_ic_close.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_bg_quick_cyan.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/bg_quick_cyan.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_bg_total_card.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/bg_total_card.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/layout_activity_main.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/layout_dialog_servicio.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/layout/dialog_servicio.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.controlservicios.app-main-36:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_bg_quick_green.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/bg_quick_green.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/layout_fragment_home.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/drawable_bg_search.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/drawable/bg_search.xml"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.controlservicios.app-main-36:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.controlservicios.app-debug-34:/layout_item_servicio.xml.flat",
+        "source": "com.example.controlservicios.app-main-36:/layout/item_servicio.xml"
+    }
+]

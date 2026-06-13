@@ -1,0 +1,34 @@
+<resources>
+    <!-- Paleta general -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Fondo y superficies -->
+    <color name="cs_background">#0D1B2A</color>
+    <color name="cs_card">#1B2A3A</color>
+    <color name="cs_card_border">#2A3F54</color>
+
+    <!-- Color primario / barra de título -->
+    <color name="cs_primary">#2196F3</color>
+    <color name="cs_primary_dark">#1769AA</color>
+
+    <!-- Texto -->
+    <color name="cs_text_primary">#FFFFFF</color>
+    <color name="cs_text_secondary">#9AA7B5</color>
+    <color name="cs_text_hint">#6B7A8D</color>
+
+    <!-- Estados / acentos -->
+    <color name="cs_green">#4CAF50</color>
+    <color name="cs_orange">#FFA726</color>
+    <color name="cs_red">#E57373</color>
+    <color name="cs_whatsapp">#25D366</color>
+
+    <!-- Bottom navigation -->
+    <color name="cs_nav_background">#0D1B2A</color>
+    <color name="cs_nav_selected_bg">#D1C4E9</color>
+    <color name="cs_nav_selected_icon">#311B92</color>
+    <color name="cs_nav_unselected_icon">#9AA7B5</color>
+
+    <!-- FAB -->
+    <color name="cs_fab">#29B6F6</color>
+</resources>
